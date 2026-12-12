@@ -1,13 +1,11 @@
-0.25.0
-74f6b978084f335f2df9d49a2ba07d46b995d93897d0ca9cb8927dc12a58c126
-1979162
+0.26.0
+f6a317a329ecc51e104ba5f922d95a8e379a4ba94368ec1d8dae88b5279438cd
+1981529
 NOUVEAUTÉS
-• Nouveau tableau de bord avec cadrans latéraux et courbe centrale du temps par image.
-• Mon PC affiche le CPU, la carte mère, le BIOS, la RAM, le GPU et les disques.
-• Fréquences P/E, BCLK, RAM, GPU et VRAM selon les capteurs disponibles.
-• Accès direct aux sources HWiNFO et au diagnostic du CPU.
+• Les réglages des composants et des débits sont sous la roue dentée de Mon PC.
+• Les boutons Sensor Panel, Affichage et Skins occupent toute la rangée.
+• Copier place la configuration et les mesures de jeu disponibles dans le presse-papiers. Le mode démo exclut les valeurs simulées.
 
-BOGUES CORRIGÉS
-• Le cadran CPU revient à la charge si la température expire, puis retrouve la température à son retour.
-• Lecture de la ligne précédente si la fin du CSV est incomplète et la mesure encore récente.
-• Secours par HWiNFO Gadget si les capteurs y sont publiés. Les valeurs anciennes sont signalées.
+CORRECTIFS ET AFFICHAGE
+• Le démarrage de HWiNFO est signalé en gris. L’avertissement orange apparaît après 10 secondes sans mesure récente si un CSV est configuré.
+• Sans CSV ni données Gadget, Mon PC indique Mode natif.

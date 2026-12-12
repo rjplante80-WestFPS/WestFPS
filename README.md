@@ -2,37 +2,39 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger WestFPS 0.25.0 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.25.0_x64.zip)
+## [Télécharger WestFPS 0.26.0 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.26.0_x64.zip)
 
-**Depuis WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
+**Depuis WestFPS 0.24.0 ou 0.25.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
 **Installation manuelle** — Quitte WestFPS près de l’horloge, extrais le ZIP au complet et lance WestFPS.exe. Laisse PresentMon.exe dans le même dossier. Les préférences restent dans ton profil Windows.
 
-## Version 0.25.0
+## Version 0.26.0
 
 ### NOUVEAUTÉS
 
-- Nouveau tableau de bord avec cadrans latéraux et courbe centrale du temps par image.
-- Mon PC affiche le CPU, la carte mère, le BIOS, la RAM, le GPU et les disques.
-- Fréquences P/E, BCLK, RAM, GPU et VRAM selon les capteurs disponibles.
-- Accès direct aux sources HWiNFO et au diagnostic du CPU.
+- Les réglages des composants et des débits sont sous la roue dentée de Mon PC.
+- Les boutons Sensor Panel, Affichage et Skins occupent toute la rangée.
+- Copier place la configuration et les mesures de jeu disponibles dans le presse-papiers. Le mode démo exclut les valeurs simulées.
 
-### BOGUES CORRIGÉS
+### CORRECTIFS ET AFFICHAGE
 
-- Le cadran CPU revient à la charge si la température expire, puis retrouve la température à son retour.
-- Lecture de la ligne précédente si la fin du CSV est incomplète et la mesure encore récente.
-- Secours par HWiNFO Gadget si les capteurs y sont publiés. Les valeurs anciennes sont signalées.
+- Le démarrage de HWiNFO est signalé en gris. L’avertissement orange apparaît après 10 secondes sans mesure récente si un CSV est configuré.
+- Sans CSV ni données Gadget, Mon PC indique Mode natif.
+
+### Mon PC
+
+La roue dentée ouvre les réglages du matériel et des débits. **Copier** prépare un résumé dans le presse-papiers de Windows, avec les FPS, la moyenne et le 1 % low si disponibles. WestFPS ne publie pas ces informations.
 
 ### Capteurs CPU
 
-Dans **Sources HWiNFO**, choisis le journal CSV actif. Pour disposer d’une source de secours, publie dans HWiNFO Gadget les capteurs CPU Package (°C), CPU Package Power (W), Vcore (V) et CPU Fan (RPM). Un tiret indique une donnée indisponible. Les fréquences estimées par Windows sont signalées par le symbole ~.
+Dans **Sources HWiNFO**, choisis le journal CSV actif. Pour disposer d’une source de secours, publie dans HWiNFO Gadget les capteurs CPU Package (°C), CPU Package Power (W), Vcore (V) et CPU Fan (RPM). Un tiret indique une donnée indisponible.
 
 ### Vérification
 
-SHA-256 du ZIP 0.25.0
+SHA-256 du ZIP 0.26.0
 
-`74f6b978084f335f2df9d49a2ba07d46b995d93897d0ca9cb8927dc12a58c126`
+`f6a317a329ecc51e104ba5f922d95a8e379a4ba94368ec1d8dae88b5279438cd`
 
-[Version précédente 0.24.0](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.24.0_x64.zip)
+[Version précédente 0.25.0](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.25.0_x64.zip)
 
 Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence.
