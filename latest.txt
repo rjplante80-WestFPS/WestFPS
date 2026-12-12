@@ -1,0 +1,11 @@
+0.24.0
+0e3c97fc24b15de40e872e0d564e70ca05ce15d55081c1a214ee1cd224735ce6
+1972529
+NOUVEAUTÉS
+• Vérification au démarrage et bouton Mises à jour.
+• Courbe du débit, progression, volume reçu et temps restant estimé.
+• Contrôle SHA-256, sauvegarde et redémarrage après confirmation.
+
+BOGUES CORRIGÉS
+• Le mode auto respecte les jeux mémorisés dont le nom ressemble à celui d’un lanceur.
+• Alterner entre deux fenêtres non reconnues ne relance plus la détection en boucle pendant le délai de 30 secondes.
