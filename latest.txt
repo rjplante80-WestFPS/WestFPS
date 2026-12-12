@@ -1,12 +1,11 @@
-0.27.0
-18a318402d798476f83c2550f2908d1083f75a2bbf0eb7f01883c0fcab860b2b
-1986246
-NOUVEAUTÉS
-• La capture automatique remplace la liste des processus sur l’écran principal. La touche J ouvre le choix manuel au besoin.
-• Mon PC indique les cœurs physiques et les threads détectés par Windows. Les P-Cores et les E-Cores ont chacun leur fréquence en GHz.
-• La fiche graphique distingue les fréquences du GPU et de la VRAM en MHz, la mémoire dédiée totale et son utilisation si disponible.
-• Le bouton Copier inclut les nombres de cœurs et de threads ainsi que la capacité de VRAM détectée.
+0.27.1
+7425d14711c039fc22964678a4c66372fc7458a8a818f237190304e11f5035d3
+1987498
+CORRECTIFS DU SENSOR PANEL
+• Si le journal HWiNFO se fige, WestFPS cherche dans le même dossier un CSV récent avec exactement les mêmes colonnes et des mesures CPU. Le fichier choisi reprend la priorité dès son retour.
+• Le secours HWiNFO Gadget vérifie aussi les données publiées pour le PC et réessaie si une écriture est en cours.
+• Lecture de formats de date et d’heure supplémentaires.
 
-CORRECTIFS
-• WestFPS ne présélectionne plus la première fenêtre Windows au lancement.
-• L’affichage des fréquences GPU peut compléter une lecture HWiNFO partielle avec les données du pilote AMD.
+DIAGNOSTIC
+• Appuie sur C dans le Sensor Panel pour suivre les valeurs CPU et le journal de relève. Le diagnostic se rafraîchit chaque seconde.
+• Si le journal s’arrête et qu’aucun secours ne fournit les mesures, relance la journalisation HWiNFO ou sélectionne le CSV actif.

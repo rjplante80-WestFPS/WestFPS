@@ -2,25 +2,24 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger WestFPS 0.27.0 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.27.0_x64.zip)
+## [Télécharger WestFPS 0.27.1 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.27.1_x64.zip)
 
 **À partir de WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
 **Installation manuelle** — Quitte WestFPS près de l’horloge, extrais le ZIP au complet et lance WestFPS.exe. Laisse PresentMon.exe dans le même dossier. Les préférences restent dans ton profil Windows.
 
-## Version 0.27.0
+## Version 0.27.1
 
-### NOUVEAUTÉS
+### CORRECTIFS DU SENSOR PANEL
 
-- La capture automatique remplace la liste des processus sur l’écran principal. La touche J ouvre le choix manuel au besoin.
-- Mon PC indique les cœurs physiques et les threads détectés par Windows. Les P-Cores et les E-Cores ont chacun leur fréquence en GHz.
-- La fiche graphique distingue les fréquences du GPU et de la VRAM en MHz, la mémoire dédiée totale et son utilisation si disponible.
-- Le bouton Copier inclut les nombres de cœurs et de threads ainsi que la capacité de VRAM détectée.
+- Si le journal HWiNFO se fige, WestFPS cherche dans le même dossier un CSV récent avec exactement les mêmes colonnes et des mesures CPU. Le fichier choisi reprend la priorité dès son retour.
+- Le secours HWiNFO Gadget vérifie aussi les données publiées pour le PC et réessaie si une écriture est en cours.
+- Lecture de formats de date et d’heure supplémentaires.
 
-### CORRECTIFS
+### DIAGNOSTIC
 
-- WestFPS ne présélectionne plus la première fenêtre Windows au lancement.
-- L’affichage des fréquences GPU peut compléter une lecture HWiNFO partielle avec les données du pilote AMD.
+- Appuie sur C dans le Sensor Panel pour suivre les valeurs CPU et le journal de relève. Le diagnostic se rafraîchit chaque seconde.
+- Si le journal s’arrête et qu’aucun secours ne fournit les mesures, relance la journalisation HWiNFO ou sélectionne le CSV actif.
 
 ### Mon PC
 
@@ -32,10 +31,10 @@ Dans **Sources HWiNFO**, choisis le journal CSV actif. Pour disposer d’une sou
 
 ### Vérification
 
-SHA-256 du ZIP 0.27.0
+SHA-256 du ZIP 0.27.1
 
-`18a318402d798476f83c2550f2908d1083f75a2bbf0eb7f01883c0fcab860b2b`
+`7425d14711c039fc22964678a4c66372fc7458a8a818f237190304e11f5035d3`
 
-[Version précédente 0.26.1](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.26.1_x64.zip)
+[Version précédente 0.27.0](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.27.0_x64.zip)
 
 Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence.
