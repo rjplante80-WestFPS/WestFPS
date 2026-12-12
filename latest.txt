@@ -1,11 +1,8 @@
-0.26.0
-f6a317a329ecc51e104ba5f922d95a8e379a4ba94368ec1d8dae88b5279438cd
-1981529
-NOUVEAUTÉS
-• Les réglages des composants et des débits sont sous la roue dentée de Mon PC.
-• Les boutons Sensor Panel, Affichage et Skins occupent toute la rangée.
-• Copier place la configuration et les mesures de jeu disponibles dans le presse-papiers. Le mode démo exclut les valeurs simulées.
-
-CORRECTIFS ET AFFICHAGE
-• Le démarrage de HWiNFO est signalé en gris. L’avertissement orange apparaît après 10 secondes sans mesure récente si un CSV est configuré.
-• Sans CSV ni données Gadget, Mon PC indique Mode natif.
+0.26.1
+67fbdc359e021bed4a8339627040dfc7296d512c71d365eb57dd232692cb9eb6
+1982975
+CORRECTIF MÉMOIRE VIVE
+• Mon PC affiche le débit DDR en MT/s et l’horloge mémoire en MHz. Le signe ≈ identifie une horloge calculée.
+• Davantage de libellés HWiNFO en français et en anglais sont reconnus.
+• Sans lecture récente, WestFPS utilise la vitesse configurée signalée par Windows si les barrettes concordent. Sinon, le profil WestFPS est indiqué explicitement.
+• Le Sensor Panel et le résumé copié utilisent la même priorité des sources. La vitesse du profil seul est exclue du résumé.
