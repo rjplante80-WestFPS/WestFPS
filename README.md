@@ -1,30 +1,38 @@
 # WestFPS
 
-Outil portable de suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
+Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger WestFPS 0.24.0 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.24.0_x64.zip)
+## [Télécharger WestFPS 0.25.0 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.25.0_x64.zip)
 
-Quitte WestFPS depuis l’icône près de l’horloge, extrais le ZIP au complet dans un dossier où tu peux écrire et ouvre **WestFPS.exe**. Garde PresentMon.exe à côté. Pour la première mise à niveau depuis la version 0.23.0 ou une version antérieure, utilise le ZIP ci-dessus.
+**Depuis WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
-À partir de la version 0.24.0, WestFPS consulte `latest.txt` sur GitHub au démarrage. Clique sur **Mises à jour** pour lire les notes et décider de l’installation. La sauvegarde se trouve dans le dossier **Sauvegardes**. Les réglages restent dans le profil Windows.
+**Installation manuelle** — Quitte WestFPS près de l’horloge, extrais le ZIP au complet et lance WestFPS.exe. Laisse PresentMon.exe dans le même dossier. Les préférences restent dans ton profil Windows.
 
-## Version 0.24.0
+## Version 0.25.0
 
 ### NOUVEAUTÉS
 
-- Vérification au démarrage et bouton Mises à jour.
-- Courbe du débit, progression, volume reçu et temps restant estimé.
-- Contrôle SHA-256, sauvegarde et redémarrage après confirmation.
+- Nouveau tableau de bord avec cadrans latéraux et courbe centrale du temps par image.
+- Mon PC affiche le CPU, la carte mère, le BIOS, la RAM, le GPU et les disques.
+- Fréquences P/E, BCLK, RAM, GPU et VRAM selon les capteurs disponibles.
+- Accès direct aux sources HWiNFO et au diagnostic du CPU.
 
 ### BOGUES CORRIGÉS
 
-- Le mode auto respecte les jeux mémorisés dont le nom ressemble à celui d’un lanceur.
-- Alterner entre deux fenêtres non reconnues ne relance plus la détection en boucle pendant le délai de 30 secondes.
+- Le cadran CPU revient à la charge si la température expire, puis retrouve la température à son retour.
+- Lecture de la ligne précédente si la fin du CSV est incomplète et la mesure encore récente.
+- Secours par HWiNFO Gadget si les capteurs y sont publiés. Les valeurs anciennes sont signalées.
 
-## Vérification
+### Capteurs CPU
 
-SHA-256 du ZIP
+Dans **Sources HWiNFO**, choisis le journal CSV actif. Pour disposer d’une source de secours, publie dans HWiNFO Gadget les capteurs CPU Package (°C), CPU Package Power (W), Vcore (V) et CPU Fan (RPM). Un tiret indique une donnée indisponible. Les fréquences estimées par Windows sont signalées par le symbole ~.
 
-`0e3c97fc24b15de40e872e0d564e70ca05ce15d55081c1a214ee1cd224735ce6`
+### Vérification
 
-Le paquet comprend PresentMon et sa licence. Ce dépôt distribue uniquement les versions compilées de WestFPS.
+SHA-256 du ZIP 0.25.0
+
+`74f6b978084f335f2df9d49a2ba07d46b995d93897d0ca9cb8927dc12a58c126`
+
+[Version précédente 0.24.0](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.24.0_x64.zip)
+
+Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence.

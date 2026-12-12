@@ -1,11 +1,13 @@
-0.24.0
-0e3c97fc24b15de40e872e0d564e70ca05ce15d55081c1a214ee1cd224735ce6
-1972529
+0.25.0
+74f6b978084f335f2df9d49a2ba07d46b995d93897d0ca9cb8927dc12a58c126
+1979162
 NOUVEAUTÉS
-• Vérification au démarrage et bouton Mises à jour.
-• Courbe du débit, progression, volume reçu et temps restant estimé.
-• Contrôle SHA-256, sauvegarde et redémarrage après confirmation.
+• Nouveau tableau de bord avec cadrans latéraux et courbe centrale du temps par image.
+• Mon PC affiche le CPU, la carte mère, le BIOS, la RAM, le GPU et les disques.
+• Fréquences P/E, BCLK, RAM, GPU et VRAM selon les capteurs disponibles.
+• Accès direct aux sources HWiNFO et au diagnostic du CPU.
 
 BOGUES CORRIGÉS
-• Le mode auto respecte les jeux mémorisés dont le nom ressemble à celui d’un lanceur.
-• Alterner entre deux fenêtres non reconnues ne relance plus la détection en boucle pendant le délai de 30 secondes.
+• Le cadran CPU revient à la charge si la température expire, puis retrouve la température à son retour.
+• Lecture de la ligne précédente si la fin du CSV est incomplète et la mesure encore récente.
+• Secours par HWiNFO Gadget si les capteurs y sont publiés. Les valeurs anciennes sont signalées.
