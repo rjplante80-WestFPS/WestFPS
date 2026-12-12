@@ -2,24 +2,29 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger WestFPS 0.26.1 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.26.1_x64.zip)
+## [Télécharger WestFPS 0.27.0 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.27.0_x64.zip)
 
 **À partir de WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
 **Installation manuelle** — Quitte WestFPS près de l’horloge, extrais le ZIP au complet et lance WestFPS.exe. Laisse PresentMon.exe dans le même dossier. Les préférences restent dans ton profil Windows.
 
-## Version 0.26.1
+## Version 0.27.0
 
-### Correctif mémoire vive
+### NOUVEAUTÉS
 
-- Mon PC affiche le débit DDR en MT/s et l’horloge mémoire en MHz. Le signe ≈ identifie une horloge calculée.
-- Davantage de libellés HWiNFO en français et en anglais sont reconnus.
-- Sans lecture récente, WestFPS utilise la vitesse configurée signalée par Windows si les barrettes concordent. Sinon, le profil WestFPS est indiqué explicitement.
-- Le Sensor Panel et le résumé copié utilisent la même priorité des sources. La vitesse du profil seul est exclue du résumé.
+- La capture automatique remplace la liste des processus sur l’écran principal. La touche J ouvre le choix manuel au besoin.
+- Mon PC indique les cœurs physiques et les threads détectés par Windows. Les P-Cores et les E-Cores ont chacun leur fréquence en GHz.
+- La fiche graphique distingue les fréquences du GPU et de la VRAM en MHz, la mémoire dédiée totale et son utilisation si disponible.
+- Le bouton Copier inclut les nombres de cœurs et de threads ainsi que la capacité de VRAM détectée.
+
+### CORRECTIFS
+
+- WestFPS ne présélectionne plus la première fenêtre Windows au lancement.
+- L’affichage des fréquences GPU peut compléter une lecture HWiNFO partielle avec les données du pilote AMD.
 
 ### Mon PC
 
-La roue dentée ouvre les réglages du matériel et des débits. **Copier** prépare un résumé dans le presse-papiers de Windows, avec les FPS, la moyenne et le 1 % low si disponibles. WestFPS ne publie pas ces informations.
+La roue dentée ouvre les réglages du matériel et des débits. **Copier** place un résumé dans le presse-papiers de Windows. WestFPS ne publie pas ces informations.
 
 ### Capteurs CPU
 
@@ -27,10 +32,10 @@ Dans **Sources HWiNFO**, choisis le journal CSV actif. Pour disposer d’une sou
 
 ### Vérification
 
-SHA-256 du ZIP 0.26.1
+SHA-256 du ZIP 0.27.0
 
-`67fbdc359e021bed4a8339627040dfc7296d512c71d365eb57dd232692cb9eb6`
+`18a318402d798476f83c2550f2908d1083f75a2bbf0eb7f01883c0fcab860b2b`
 
-[Version précédente 0.26.0](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.26.0_x64.zip)
+[Version précédente 0.26.1](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.26.1_x64.zip)
 
 Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence.

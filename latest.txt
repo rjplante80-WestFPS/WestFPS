@@ -1,8 +1,12 @@
-0.26.1
-67fbdc359e021bed4a8339627040dfc7296d512c71d365eb57dd232692cb9eb6
-1982975
-CORRECTIF MÉMOIRE VIVE
-• Mon PC affiche le débit DDR en MT/s et l’horloge mémoire en MHz. Le signe ≈ identifie une horloge calculée.
-• Davantage de libellés HWiNFO en français et en anglais sont reconnus.
-• Sans lecture récente, WestFPS utilise la vitesse configurée signalée par Windows si les barrettes concordent. Sinon, le profil WestFPS est indiqué explicitement.
-• Le Sensor Panel et le résumé copié utilisent la même priorité des sources. La vitesse du profil seul est exclue du résumé.
+0.27.0
+18a318402d798476f83c2550f2908d1083f75a2bbf0eb7f01883c0fcab860b2b
+1986246
+NOUVEAUTÉS
+• La capture automatique remplace la liste des processus sur l’écran principal. La touche J ouvre le choix manuel au besoin.
+• Mon PC indique les cœurs physiques et les threads détectés par Windows. Les P-Cores et les E-Cores ont chacun leur fréquence en GHz.
+• La fiche graphique distingue les fréquences du GPU et de la VRAM en MHz, la mémoire dédiée totale et son utilisation si disponible.
+• Le bouton Copier inclut les nombres de cœurs et de threads ainsi que la capacité de VRAM détectée.
+
+CORRECTIFS
+• WestFPS ne présélectionne plus la première fenêtre Windows au lancement.
+• L’affichage des fréquences GPU peut compléter une lecture HWiNFO partielle avec les données du pilote AMD.
