@@ -2,15 +2,17 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger WestFPS 0.28.1 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.1_x64.zip)
+## [Télécharger WestFPS 0.28.2 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.2_x64.zip)
 
 **À partir de WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
 **Installation manuelle** — Quitte WestFPS près de l’horloge, extrais le ZIP au complet et lance WestFPS.exe. Laisse PresentMon.exe dans le même dossier. Les préférences restent dans ton profil Windows.
 
-## Version 0.28.1
+## Version 0.28.2
 
-La version 0.28.1 corrige le numéro de version du fichier Windows qui empêchait l’installation automatique de la 0.28.0. Tu peux passer directement de 0.27.2 à 0.28.1.
+**Si Windows refuse de lancer la version 0.28.1**, télécharge la 0.28.2 et extrais-la dans un nouveau dossier. Ouvre WestFPS.exe depuis ce dossier. La 0.28.2 rétablit le manifeste Windows de la 0.27.2. Le manifeste et les icônes ont été comparés aux originaux. Le démarrage sous Windows reste à confirmer.
+
+Lors des prochaines mises à jour, la 0.28.2 attend la libération de WestFPS.exe avant le remplacement des fichiers. Après une erreur, Réessayer vérifie à nouveau la version disponible.
 
 ### Capteurs CPU en direct
 
@@ -28,9 +30,9 @@ La roue dentée ouvre les réglages du matériel et des débits. **Copier** plac
 
 ### Vérification
 
-SHA-256 du ZIP 0.28.1
+SHA-256 du ZIP 0.28.2
 
-`cd837dbbd4fa6e88bcc6e784f479b92d330e3f690aacd8c5a5dd82cee9c56d6e`
+`874fa6667bc773f72e33c9b45bbd7e29b91473d3b25616ad108df49f61dbc991`
 
 [Version précédente 0.27.1](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.27.1_x64.zip)
 
