@@ -1,6 +1,9 @@
-0.28.0
-5250371b0b56c9a1961f6c12d21f2863975db77a2e8cee0b0d5f156179ddd48a
-1984767
+0.28.1
+cd837dbbd4fa6e88bcc6e784f479b92d330e3f690aacd8c5a5dd82cee9c56d6e
+1984766
+CORRECTIF D’INSTALLATION
+• La version du fichier Windows correspond maintenant à la version publiée. Passe directement de 0.27.2 à 0.28.1.
+
 CAPTEURS CPU EN DIRECT
 • Dans les réglages de HWiNFO64, active Shared Memory Support et garde les capteurs ouverts.
 • Température CPU, puissance, Vcore et ventilateur CPU fonctionnent sans CSV. Les colonnes CPU du CSV sont ignorées.
