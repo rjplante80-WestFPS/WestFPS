@@ -1,11 +1,9 @@
-0.27.1
-7425d14711c039fc22964678a4c66372fc7458a8a818f237190304e11f5035d3
-1987498
-CORRECTIFS DU SENSOR PANEL
-• Si le journal HWiNFO se fige, WestFPS cherche dans le même dossier un CSV récent avec exactement les mêmes colonnes et des mesures CPU. Le fichier choisi reprend la priorité dès son retour.
-• Le secours HWiNFO Gadget vérifie aussi les données publiées pour le PC et réessaie si une écriture est en cours.
-• Lecture de formats de date et d’heure supplémentaires.
-
-DIAGNOSTIC
-• Appuie sur C dans le Sensor Panel pour suivre les valeurs CPU et le journal de relève. Le diagnostic se rafraîchit chaque seconde.
-• Si le journal s’arrête et qu’aucun secours ne fournit les mesures, relance la journalisation HWiNFO ou sélectionne le CSV actif.
+0.28.0
+5250371b0b56c9a1961f6c12d21f2863975db77a2e8cee0b0d5f156179ddd48a
+1984767
+CAPTEURS CPU EN DIRECT
+• Dans les réglages de HWiNFO64, active Shared Memory Support et garde les capteurs ouverts.
+• Température CPU, puissance, Vcore et ventilateur CPU fonctionnent sans CSV. Les colonnes CPU du CSV sont ignorées.
+• WestFPS réessaie automatiquement et complète les valeurs manquantes avec HWiNFO Gadget si configuré.
+• Appuie sur C dans le Sensor Panel. HWiNFO direct 4/4 confirme les quatre mesures en mémoire partagée.
+• Tests sur mémoire simulée. Validation sur PC Windows avec HWiNFO64 à effectuer.
