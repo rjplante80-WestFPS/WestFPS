@@ -1,14 +1,7 @@
-0.28.2
-874fa6667bc773f72e33c9b45bbd7e29b91473d3b25616ad108df49f61dbc991
-1985052
-CORRECTIF DU DÉMARRAGE WINDOWS
-• Rétablissement du manifeste Windows de la 0.27.2.
-• Si WestFPS ne démarre plus, extrais la 0.28.2 dans un nouveau dossier et lance WestFPS.exe.
-• Pour les prochaines mises à jour, WestFPS attend la libération du fichier et vérifie de nouveau la version après une erreur.
-
-CAPTEURS CPU EN DIRECT
-• Dans les réglages de HWiNFO64, active Shared Memory Support et garde les capteurs ouverts.
-• Température CPU, puissance, Vcore et ventilateur CPU fonctionnent sans CSV. Les colonnes CPU du CSV sont ignorées.
-• WestFPS réessaie automatiquement et complète les valeurs manquantes avec HWiNFO Gadget si configuré.
-• Appuie sur C dans le Sensor Panel. HWiNFO direct 4/4 confirme les quatre mesures en mémoire partagée.
-• Tests sur mémoire simulée. Validation sur PC Windows avec HWiNFO64 à effectuer.
+0.28.3
+1b99e3ce8b42b44150f2751f48c65c5908f85e590d28a8d4b79ed6f8942c3651
+1989061
+CORRECTIF DE LA FENÊTRE PRINCIPALE
+• La réouverture depuis l’icône près de l’horloge rétablit une taille utilisable.
+• Les capteurs et le Sensor Panel sont inchangés.
+• Le paquet a été vérifié; le comportement reste à confirmer sur Windows.
