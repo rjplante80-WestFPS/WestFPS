@@ -1,5 +1,5 @@
-0.28.4
-fdbeed8b56157c9088ab8c893adbf5d3ecd686aeb3ac31efe0848a857f819fa5
-1988937
-FRAMEVIGIE — NOM AFFICHÉ UNIQUEMENT
-Les réglages, les capteurs et le Sensor Panel sont inchangés. WestFPS.exe conserve son nom technique. Paquet et retour arrière testés en labo; lancement Windows à confirmer.
+0.28.5
+33513ba2acea95d6c27cc45371e13b2017dfbb042f807f76bb8fcf42b50258d7
+603288
+FRAMEVIGIE — NOM ET ICÔNE
+Le tableau de bord affiche FrameVigie. Nouveau V dans l’icône et à l’ouverture. Fonctions et réglages inchangés.

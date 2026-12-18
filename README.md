@@ -2,11 +2,11 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger FrameVigie 0.28.4 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.4_x64.zip)
+## [Télécharger FrameVigie 0.28.5 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.5_x64.zip)
 
-La 0.28.4 change uniquement le nom affiché. Les fonctionnalités, les préférences et le nom du fichier `WestFPS.exe` sont conservés. Le paquet, la mise à jour de fichiers et le retour arrière ont été vérifiés en labo; le lancement sur Windows reste à confirmer.
+Le tableau de bord affiche FrameVigie. L’icône et l’écran de démarrage portent le V de FrameVigie. Les fonctions et les réglages sont inchangés. Vérification du paquet et de la mise à jour de fichiers en labo; cet affichage reste à confirmer sur Windows.
 
-[Revenir à WestFPS 0.28.3](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.3_x64.zip) · SHA-256 du ZIP 0.28.4 : `fdbeed8b56157c9088ab8c893adbf5d3ecd686aeb3ac31efe0848a857f819fa5`
+[Version précédente 0.28.4](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.4_x64.zip) · SHA-256 du ZIP 0.28.5 : `33513ba2acea95d6c27cc45371e13b2017dfbb042f807f76bb8fcf42b50258d7`
 
 **À partir de WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
