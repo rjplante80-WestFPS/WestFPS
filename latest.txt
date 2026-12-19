@@ -1,5 +1,5 @@
-0.28.5
-33513ba2acea95d6c27cc45371e13b2017dfbb042f807f76bb8fcf42b50258d7
-603288
-FRAMEVIGIE — NOM ET ICÔNE
-Le tableau de bord affiche FrameVigie. Nouveau V dans l’icône et à l’ouverture. Fonctions et réglages inchangés.
+0.28.6
+a5f83781946748897923b7cc9cc6f06cfadfc29683abed6350bb398dcb0094af
+599996
+FRAMEVIGIE — 0,1 % LOW
+Le tableau de bord ajoute le 0,1 % Low après 1 000 images valides. Le SensorPanel et les préférences restent inchangés.

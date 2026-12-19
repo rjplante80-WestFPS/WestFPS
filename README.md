@@ -2,11 +2,11 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger FrameVigie 0.28.5 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.5_x64.zip)
+## [Télécharger FrameVigie 0.28.6 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.6_x64.zip)
 
-Le tableau de bord affiche FrameVigie. L’icône et l’écran de démarrage portent le V de FrameVigie. Les fonctions et les réglages sont inchangés. Vérification du paquet et de la mise à jour de fichiers en labo; cet affichage reste à confirmer sur Windows.
+Le tableau de bord ajoute le 0,1 % Low à côté du 1 % Low et de la moyenne. La valeur apparaît après 1 000 images valides dans la capture. Affichage vérifié dans PAYDAY 3 sous Windows. Le SensorPanel et les préférences restent inchangés.
 
-[Version précédente 0.28.4](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.4_x64.zip) · SHA-256 du ZIP 0.28.5 : `33513ba2acea95d6c27cc45371e13b2017dfbb042f807f76bb8fcf42b50258d7`
+[Version précédente 0.28.5](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.5_x64.zip) · SHA-256 du ZIP 0.28.6 : `a5f83781946748897923b7cc9cc6f06cfadfc29683abed6350bb398dcb0094af`
 
 **À partir de WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
 
