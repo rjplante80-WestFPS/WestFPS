@@ -2,15 +2,17 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran secondaire.
 
-## [Télécharger FrameVigie 0.28.6 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.6_x64.zip)
+## [Télécharger FrameVigie 0.30.2 stable pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.30.2_x64.zip)
 
-Le tableau de bord ajoute le 0,1 % Low à côté du 1 % Low et de la moyenne. La valeur apparaît après 1 000 images valides dans la capture. Affichage vérifié dans PAYDAY 3 sous Windows. Le SensorPanel et les préférences restent inchangés.
+- Le SensorPanel essaie automatiquement de lire les FPS du pilote AMD pour le jeu détecté, sans activer la journalisation Adrenalin. Il revient au compteur normal si le pilote ne fournit pas de mesure.
+- Le 1 % Low et les autres statistiques **CAPT.** restent basés sur la capture PresentMon. Le libellé **FPS AMD** identifie la source du compteur; il n'indique pas si le Frame Gen est actif.
+- Les essais avec et sans Frame Gen ont été confirmés sur le PC du propriétaire. La mesure du pilote n'est pas garantie pour toutes les configurations.
 
-[Version précédente 0.28.5](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.5_x64.zip) · SHA-256 du ZIP 0.28.6 : `a5f83781946748897923b7cc9cc6f06cfadfc29683abed6350bb398dcb0094af`
+**Installation manuelle** : quitte FrameVigie près de l'horloge, extrais tout le ZIP dans un nouveau dossier et lance `WestFPS.exe`. Garde `FrameVigie.AmdFps.exe` et `PresentMon.exe` dans ce même dossier. Les réglages restent dans ton profil Windows.
 
-**À partir de WestFPS 0.24.0**, ferme le jeu, ouvre WestFPS, puis clique sur **Mises à jour**. Les fichiers remplacés sont conservés dans le dossier Sauvegardes.
+**Mises à jour intégrées** : le canal intégré reste en 0.28.6. L'ancien installateur n'accepte pas le fichier AMD supplémentaire du ZIP 0.30.2. Utilise le lien de téléchargement ci-dessus pour cette version.
 
-**Installation manuelle** — Quitte WestFPS près de l’horloge, extrais le ZIP au complet et lance WestFPS.exe. Laisse PresentMon.exe dans le même dossier. Les préférences restent dans ton profil Windows.
+[Version précédente 0.28.6](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.6_x64.zip) · SHA-256 du ZIP 0.30.2 : `81e501a4abbde93715e892651f50cd1445872aa6a39c8fedba6fbb2102867f75`
 
 ## Version 0.28.3
 
