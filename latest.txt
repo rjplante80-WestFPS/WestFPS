@@ -1,5 +1,8 @@
 0.28.6
 a5f83781946748897923b7cc9cc6f06cfadfc29683abed6350bb398dcb0094af
 599996
-FRAMEVIGIE — 0,1 % LOW
-Le tableau de bord ajoute le 0,1 % Low après 1 000 images valides. Le SensorPanel et les préférences restent inchangés.
+VERSION STABLE SUR GITHUB : 0.30.2
+Installation manuelle : ouvre le dépôt GitHub rjplante80-WestFPS/WestFPS et télécharge le ZIP 0.30.2. Si ta version installée est déjà 0.30.2, tu n’as rien à faire.
+
+MISE À JOUR AUTOMATIQUE : 0.28.6
+Le canal automatique conserve la 0.28.6, car l’ancien installateur ne prend pas en charge le fichier AMD ajouté à la 0.30.2. Le libellé « Version publiée » ci-dessus désigne ce canal uniquement.
