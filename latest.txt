@@ -1,5 +1,5 @@
-0.30.2
-a0655d8d927cbe603cbf59bdd6e1a52c3ce5bd1d0fc8d1c02bb56b4e4f00d62c
-624833
-FRAMEVIGIE 0.30.2 STABLE
-Lecture automatique des FPS AMD pour les jeux détectés, sans journalisation Adrenalin. Les statistiques CAPT. restent distinctes. Si ta version installée est déjà 0.30.2, aucune réinstallation n’est nécessaire.
+0.30.7
+78d8290b53f9ad175d78eb269b35d080d546a769bfa3880ed98600aefa4809b5
+626408
+TABLEAU DE BORD ET SENSORPANEL
+Cadrans plus lisibles, palette ardoise/cyan, nouveau skin Ardoise dans le SensorPanel et bouton Démarrage Windows. La capture et les FPS ne changent pas.
