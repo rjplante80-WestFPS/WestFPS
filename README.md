@@ -4,15 +4,17 @@ Suivi des FPS et des capteurs pour Windows 11 x64, avec Sensor Panel pour écran
 
 ## [Télécharger FrameVigie 0.30.2 stable pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.30.2_x64.zip)
 
-- Le SensorPanel essaie automatiquement de lire les FPS du pilote AMD pour le jeu détecté, sans activer la journalisation Adrenalin. Il revient au compteur normal si le pilote ne fournit pas de mesure.
-- Le 1 % Low et les autres statistiques **CAPT.** restent basés sur la capture PresentMon. Le libellé **FPS AMD** identifie la source du compteur; il n'indique pas si le Frame Gen est actif.
-- Les essais avec et sans Frame Gen ont été confirmés sur le PC du propriétaire. La mesure du pilote n'est pas garantie pour toutes les configurations.
+- Le SensorPanel essaie automatiquement de lire les FPS du pilote AMD pour le jeu détecté, sans activer la journalisation Adrenalin. Il revient au compteur de capture si le pilote ne fournit pas de mesure.
+- Le 1 % Low et les autres statistiques **CAPT.** restent basés sur la capture PresentMon. Le libellé **FPS AMD** identifie la source du compteur; il n’indique pas si le Frame Gen est actif.
+- La 0.30.2 a fonctionné avec et sans Frame Gen sur le PC du propriétaire. Les résultats dépendent du jeu et du pilote.
 
-**Installation manuelle** : quitte FrameVigie près de l'horloge, extrais tout le ZIP dans un nouveau dossier et lance `WestFPS.exe`. Garde `FrameVigie.AmdFps.exe` et `PresentMon.exe` dans ce même dossier. Les réglages restent dans ton profil Windows.
+**Depuis une version plus ancienne** : quitte le jeu, ouvre **Mises à jour → Vérifier à nouveau**, puis installe la 0.30.2 proposée. Ce paquet contient le lecteur AMD intégré afin de rester compatible avec l’ancien installateur; la capture et le SensorPanel n’ont pas été modifiés.
 
-**Mises à jour intégrées** : le canal intégré reste en 0.28.6. L'ancien installateur n'accepte pas le fichier AMD supplémentaire du ZIP 0.30.2. Utilise le lien de téléchargement ci-dessus pour cette version.
+**Si tu as déjà la 0.30.2**, rien à réinstaller. Pour une installation manuelle, quitte le logiciel complètement, extrais tout le ZIP dans un dossier séparé et lance `WestFPS.exe`. Les réglages restent dans ton profil Windows.
 
-[Version précédente 0.28.6](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.6_x64.zip) · SHA-256 du ZIP 0.30.2 : `81e501a4abbde93715e892651f50cd1445872aa6a39c8fedba6fbb2102867f75`
+SHA-256 du paquet compatible avec le menu : `a0655d8d927cbe603cbf59bdd6e1a52c3ce5bd1d0fc8d1c02bb56b4e4f00d62c`.
+
+[ZIP manuel original 0.30.2, conservé à l’identique](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.30.2_x64_manuel.zip) · [Version précédente 0.28.6](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.28.6_x64.zip)
 
 ## Version 0.28.3
 

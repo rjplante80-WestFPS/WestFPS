@@ -1,8 +1,5 @@
-0.28.6
-a5f83781946748897923b7cc9cc6f06cfadfc29683abed6350bb398dcb0094af
-599996
-VERSION STABLE SUR GITHUB : 0.30.2
-Installation manuelle : ouvre le dépôt GitHub rjplante80-WestFPS/WestFPS et télécharge le ZIP 0.30.2. Si ta version installée est déjà 0.30.2, tu n’as rien à faire.
-
-MISE À JOUR AUTOMATIQUE : 0.28.6
-Le canal automatique conserve la 0.28.6, car l’ancien installateur ne prend pas en charge le fichier AMD ajouté à la 0.30.2. Le libellé « Version publiée » ci-dessus désigne ce canal uniquement.
+0.30.2
+a0655d8d927cbe603cbf59bdd6e1a52c3ce5bd1d0fc8d1c02bb56b4e4f00d62c
+624833
+FRAMEVIGIE 0.30.2 STABLE
+Lecture automatique des FPS AMD pour les jeux détectés, sans journalisation Adrenalin. Les statistiques CAPT. restent distinctes. Si ta version installée est déjà 0.30.2, aucune réinstallation n’est nécessaire.
