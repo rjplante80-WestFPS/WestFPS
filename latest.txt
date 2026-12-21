@@ -1,5 +1,5 @@
-0.30.7
-78d8290b53f9ad175d78eb269b35d080d546a769bfa3880ed98600aefa4809b5
-626408
-TABLEAU DE BORD ET SENSORPANEL
-Cadrans plus lisibles, palette ardoise/cyan, nouveau skin Ardoise dans le SensorPanel et bouton Démarrage Windows. La capture et les FPS ne changent pas.
+0.30.14
+ec6ff4726f86960c4ef02b98dd9d7cbeab9368dce0e55ce7c4c59194e22ccb3a
+638684
+FRAMEVIGIE 0.30.14 — VERSION OFFICIELLE
+Le 1 % low ignore les images hors jeu et reprend au retour après Alt+Tab. SensorPanel adaptatif, choix des mesures, menu assorti au skin. Le bouton « Signaler un bug » ouvre un rapport privé à vérifier avant envoi.
