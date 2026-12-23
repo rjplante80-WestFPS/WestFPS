@@ -1,0 +1,5 @@
+0.30.35
+73253924ede89ca1b6070580a50ccec099b33b23d4400c0b716ba41d6fdddd10
+728131
+FRAMEVIGIE 0.30.35 — VERSION OFFICIELLE
+Interface graphique FV et skins, SensorPanel adaptatif, Gaming Eco Mode, mesures des coeurs CPU, températures SSD et DDR5, débits disque dans la tuile SSD, badges matériels originaux et pictogramme réseau. Premier plan avec protection contre Peek Windows. En-tête épuré, horloge 3D, rapports privés. Canal de mise à jour FrameVigie.exe activé.

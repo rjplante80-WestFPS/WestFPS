@@ -2,18 +2,27 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec SensorPanel pour écran secondaire.
 
-## [Télécharger FrameVigie 0.30.7 pour Windows x64](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.30.7_x64.zip)
+## [Télécharger FrameVigie 0.30.35 pour Windows x64](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/FrameVigie_0.30.35_x64.zip?raw=true)
 
-- Tableau de bord rafraîchi : palette ardoise/cyan, chiffres plus grands et grille de temps d’image plus discrète.
-- Dans le SensorPanel, le nouveau skin **Ardoise** se sélectionne sous **Skins du panneau → Verre et glace**. Les 21 autres looks restent disponibles. Rien ne change à la disposition des tuiles.
-- Le bouton **Windows**, sous les cadrans, active ou désactive le lancement de FrameVigie à la prochaine ouverture de session. L’option de démarrage du SensorPanel reste séparée.
-- Aucun changement au calcul des FPS, à la capture PresentMon ou à la lecture AMD.
+### Version officielle 0.30.35
 
-**Mise à jour intégrée** : ferme le jeu, ouvre **Mises à jour → Vérifier à nouveau**, puis choisis **Installer**. Les réglages et l’historique restent dans ton profil Windows.
+- Nouveau logo FV, skins graphiques du tableau de bord, fenêtre adaptative et légendes modernisées.
+- SensorPanel : premier plan avec protection Peek, horloge 3D, titre du jeu seul, sélection des mesures, pictogrammes originaux.
+- Mesures individuelles des cœurs CPU, VRAM, températures DDR5 et SSD si capteurs disponibles, débits lecture/écriture regroupés avec les SSD.
+- Gaming Eco Mode : rafraîchissement graphique réduit en jeu, capture et calcul des statistiques conservés.
+- Rapport de bug privé avec aperçu avant envoi.
 
-**Installation manuelle** : quitte FrameVigie près de l’horloge, extrais tout le ZIP et lance `WestFPS.exe`.
+**Mises à jour intégrées** : à partir des versions utilisant `FrameVigie.exe`, ferme le jeu, ouvre **Mises à jour → Vérifier à nouveau → Installer**. Le canal de mise à jour de FrameVigie est actif.
 
-[Version précédente 0.30.2](https://raw.githubusercontent.com/rjplante80-WestFPS/WestFPS/main/downloads/WestFPS_0.30.2_x64.zip) · SHA-256 du ZIP 0.30.7 : `78d8290b53f9ad175d78eb269b35d080d546a769bfa3880ed98600aefa4809b5`
+**Migration depuis WestFPS.exe (0.30.14 et antérieures)** : quitte entièrement le logiciel près de l’horloge, conserve une sauvegarde du dossier précédent, extrais le nouveau ZIP dans un dossier distinct et lance `FrameVigie.exe`. Cette migration manuelle ne se fait qu’une fois. Les réglages du profil Windows sont conservés. L'ancien canal est conservé pour ne pas proposer un exécutable incompatible.
+
+**Tests** : le correctif Peek a été confirmé sous Windows sur écran AOC dans la 0.30.34. Les tests automatisés de la 0.30.35, notamment des statistiques de capture, des données de capteurs, du paquet et du retour arrière, sont réussis. Les nouveaux détails graphiques de la 0.30.35 et les performances sur d'autres configurations restent à confirmer en conditions réelles.
+
+SHA-256 du ZIP : `73253924ede89ca1b6070580a50ccec099b33b23d4400c0b716ba41d6fdddd10`
+
+[Version historique 0.30.14](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/WestFPS_0.30.14_x64.zip?raw=true)
+
+Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence. Les noms des fabricants sont utilisés pour identifier le matériel; les badges sont des illustrations originales FrameVigie.
 
 ## Version 0.28.3
 
