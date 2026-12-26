@@ -2,27 +2,33 @@
 
 Suivi des FPS et des capteurs pour Windows 11 x64, avec SensorPanel pour écran secondaire.
 
-## [Télécharger FrameVigie 0.30.35 pour Windows x64](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/FrameVigie_0.30.35_x64.zip?raw=true)
+## [Télécharger FrameVigie 0.32.1 pour Windows x64](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/FrameVigie_0.32.1_x64.zip?raw=true)
 
-### Version officielle 0.30.35
+### Version officielle 0.32.1 — Cyber Command Optimization Update
 
-- Nouveau logo FV, skins graphiques du tableau de bord, fenêtre adaptative et légendes modernisées.
-- SensorPanel : premier plan avec protection Peek, horloge 3D, titre du jeu seul, sélection des mesures, pictogrammes originaux.
-- Mesures individuelles des cœurs CPU, VRAM, températures DDR5 et SSD si capteurs disponibles, débits lecture/écriture regroupés avec les SSD.
-- Gaming Eco Mode : rafraîchissement graphique réduit en jeu, capture et calcul des statistiques conservés.
-- Rapport de bug privé avec aperçu avant envoi.
+- SensorPanel Cyber Command : Cyber Blue, Red Devil et Stealth, visuels matériels 2D/2.5D, cadrans, graphiques et tuiles personnalisables. Présentation classique conservée.
+- Ultra Gaming Eco : cadence visuelle adaptative en jeu et capture FPS séparée du rafraîchissement graphique.
+- Self Monitor : consommation de FrameVigie, historique et couverture des mesures disponibles.
+- Diagnostic des capteurs, reconnexion espacée aux sources compatibles, continuité visuelle des cadrans jusqu'à trois secondes avec indicateur ~.
+- Mesures CPU + GPU, températures SSD et DDR5, ressources, historiques, benchmarks et rapports de bug privés.
+- FrameVigie Remote n'est pas inclus.
 
-**Mises à jour intégrées** : à partir des versions utilisant `FrameVigie.exe`, ferme le jeu, ouvre **Mises à jour → Vérifier à nouveau → Installer**. Le canal de mise à jour de FrameVigie est actif.
+**Limite connue : Frame Generation.** Les FPS AMD/affichés capturés et les FPS de présentation sont distingués. « FG probable · non typé » indique une signature compatible avec le FG, sans confirmation explicite du pilote. Avec FG actif, les 1 % et 0,1 % Low de présentation ne représentent pas nécessairement toutes les images affichées générées. Les lows du flux affiché FG ne sont pas entièrement validés. Les mesures inconnues ne sont pas inventées.
 
-**Migration depuis WestFPS.exe (0.30.14 et antérieures)** : quitte entièrement le logiciel près de l’horloge, conserve une sauvegarde du dossier précédent, extrais le nouveau ZIP dans un dossier distinct et lance `FrameVigie.exe`. Cette migration manuelle ne se fait qu’une fois. Les réglages du profil Windows sont conservés. L'ancien canal est conservé pour ne pas proposer un exécutable incompatible.
+**Mises à jour intégrées** : depuis les versions utilisant `FrameVigie.exe`, ferme le jeu, ouvre **Mises à jour → Vérifier à nouveau → Installer**. S'il s'agit de la Beta 4 de 0.32.1, elle porte déjà le même numéro de version logicielle : télécharge le ZIP officiel manuellement pour obtenir l'en-tête final.
 
-**Tests** : le correctif Peek a été confirmé sous Windows sur écran AOC dans la 0.30.34. Les tests automatisés de la 0.30.35, notamment des statistiques de capture, des données de capteurs, du paquet et du retour arrière, sont réussis. Les nouveaux détails graphiques de la 0.30.35 et les performances sur d'autres configurations restent à confirmer en conditions réelles.
+**Migration depuis WestFPS.exe (0.30.14 et antérieures)** : quitte entièrement le logiciel près de l’horloge, conserve une sauvegarde du dossier précédent, extrais le nouveau ZIP dans un dossier distinct et lance `FrameVigie.exe`. Cette migration manuelle ne se fait qu'une fois. L'ancien canal reste inchangé pour ne pas proposer un exécutable incompatible.
 
-SHA-256 du ZIP : `73253924ede89ca1b6070580a50ccec099b33b23d4400c0b716ba41d6fdddd10`
+**Validation :** promotion autorisée de la Beta 4, avec la limite FG documentée. Tests automatisés de parité de capture, continuité des cadrans, capteurs, dispositions et Eco effectués hors Windows. Les objectifs d'impact CPU/GPU/RAM/FPS ne sont pas certifiés sur toutes les configurations. Les mesures de Self Monitor peuvent être partielles; le sous-total CPU + GPU n'est pas une mesure à la prise.
 
-[Version historique 0.30.14](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/WestFPS_0.30.14_x64.zip?raw=true)
+SHA-256 du ZIP : `21a9cd32e68eddd6a07edf61fca4ac6fcd03a09f75a4d2d75911700770ed6ada`
 
-Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence. Les noms des fabricants sont utilisés pour identifier le matériel; les badges sont des illustrations originales FrameVigie.
+### Versions précédentes
+
+- [FrameVigie 0.30.35 (archive)](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/FrameVigie_0.30.35_x64.zip?raw=true)
+- [WestFPS / FrameVigie 0.30.14 (migration historique)](https://github.com/rjplante80-WestFPS/WestFPS/blob/main/downloads/WestFPS_0.30.14_x64.zip?raw=true)
+
+Ce dépôt distribue uniquement les versions compilées. Le ZIP contient PresentMon et sa licence. Les illustrations matérielles sont originales ou génériques.
 
 ## Version 0.28.3
 

@@ -1,5 +1,5 @@
-0.30.35
-73253924ede89ca1b6070580a50ccec099b33b23d4400c0b716ba41d6fdddd10
-728131
-FRAMEVIGIE 0.30.35 — VERSION OFFICIELLE
-Interface graphique FV et skins, SensorPanel adaptatif, Gaming Eco Mode, mesures des coeurs CPU, températures SSD et DDR5, débits disque dans la tuile SSD, badges matériels originaux et pictogramme réseau. Premier plan avec protection contre Peek Windows. En-tête épuré, horloge 3D, rapports privés. Canal de mise à jour FrameVigie.exe activé.
+0.32.1
+21a9cd32e68eddd6a07edf61fca4ac6fcd03a09f75a4d2d75911700770ed6ada
+771361
+FRAMEVIGIE 0.32.1 — VERSION OFFICIELLE • CYBER COMMAND OPTIMIZATION UPDATE
+Cyber Blue, Red Devil et Stealth, SensorPanel classique conservé. Ultra Gaming Eco, Self Monitor, diagnostic des capteurs et reconnexion, continuité visuelle des cadrans, récupération de capture. FG probable ne confirme pas le type des images; les 1 %/0,1 % Low de présentation ne représentent pas nécessairement tous les FPS affichés générés. Lows du flux affiché FG non entièrement validés. Les objectifs de performances restent à mesurer. Remote non inclus.
